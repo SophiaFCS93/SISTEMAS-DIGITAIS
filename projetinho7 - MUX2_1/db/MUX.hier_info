@@ -1,0 +1,8 @@
+|MUX
+sel => saida.IN0
+sel => saida.IN0
+saida <= saida.DB_MAX_OUTPUT_PORT_TYPE
+I0 => saida.IN1
+I1 => saida.IN1
+
+

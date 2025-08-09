@@ -1,0 +1,14 @@
+
+
+module subtratorCompleto (A,B,Te,S,Ts)
+	
+	input A,B,Te;
+	output S,Ts;
+	
+	
+	assign S = (A^B)^Te;
+	assign Ts =(B & Te) | (A & Te) | (A & B);
+
+
+
+endmodule 

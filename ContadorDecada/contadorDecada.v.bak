@@ -1,0 +1,38 @@
+//PROJETO ELABORADO POR SOPHIA E EDUARDO DURANTE A MONITORIA DE SD NO DIA 01/12/2023
+// O PROJETO CONSISTE NA ELABORAÇÃO DE UM CONTADOR DE DECÁDA - 0 A 9
+
+module contadorDecada(HEX0,SW,CLOCK_50);
+	  
+	output [0:6] HEX0;
+   input [17:0] SW;
+  	input CLOCK_50;
+	
+ 	wire  novo_clock;
+   wire  reset;
+	
+	reg [3:0] Q;
+	
+	assign reset = SW[10];	
+	
+	initial 
+	   begin
+	     Q = 4'b0000;
+	   end
+
+divisor ANA(novo_clock,reset,CLOCK_50);
+
+
+always @ (posedge novo_clock or negedge reset) 
+begin
+   if (reset == 1'b0)   begin
+     Q = 4'b0000;
+   end
+   else begin
+     Q = Q + 1;
+   end
+end
+
+decodificador (Q,HEX0[0:6]);
+
+
+endmodule

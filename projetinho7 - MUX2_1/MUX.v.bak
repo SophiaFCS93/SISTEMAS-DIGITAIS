@@ -1,0 +1,8 @@
+
+// MUX 
+/*Implementar, usando Verilog HDL , um circuito digital que funcione como uma chave seletora digital
+(Multiplexador - MUX).*/
+
+module MUX ()
+
+endmodule 

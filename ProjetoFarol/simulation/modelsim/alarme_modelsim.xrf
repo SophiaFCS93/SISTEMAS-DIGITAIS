@@ -1,0 +1,9 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/Aluno/Desktop/LabSDJoaoSantoseSophia/aula1608/alarme.v
+source_file = 1, C:/Users/Aluno/Desktop/LabSDJoaoSantoseSophia/db/alarme.cbx.xml
+design_name = alarme
+instance = comp, \C~I , C, alarme, 1
+instance = comp, \P~I , P, alarme, 1
+instance = comp, \F~I , F, alarme, 1
+instance = comp, \S~0 , S~0, alarme, 1
+instance = comp, \S~I , S, alarme, 1

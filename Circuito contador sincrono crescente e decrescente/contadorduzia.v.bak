@@ -1,0 +1,23 @@
+//Prova 3 - Sophia e Clara - 07/12/2023
+//Circuito contador síncrono crescente (0 até 12) e decrescente(12 até 0)
+//
+
+module contadorDuzia(clock_50,SW,HEX0,HEX1);
+
+input [17:0]SW;
+input clock_50;
+output[3:0] HEX0, HEX1;
+
+reg [3:0]Q;
+
+wire X = SW[10];
+wire clear = SW[0];
+wire preset = SW[1];
+
+	initial //inicializando o Q como 0
+		begin	
+			Q=4'b0000;
+		end
+	
+	always @(posedge n)
+		

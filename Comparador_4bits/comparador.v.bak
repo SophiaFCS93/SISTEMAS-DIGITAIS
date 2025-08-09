@@ -1,0 +1,15 @@
+
+/* COMPARADOR 1 BIT COM ENTRADAS A E B, SAIGA IGUA, MAIOR E MENOR */
+/*Projeto elaborado por Sophia e João */
+
+module comparador(A,B,ig,ma,me);
+
+	input A,B;
+
+	output ig, ma, me;
+	
+	assign ig = (A ~^ B);
+	assign ma = (A & ~B);
+	assign me = (~A & B);
+
+endmodule 

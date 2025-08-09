@@ -1,0 +1,1525 @@
+TimeQuest Timing Analyzer report for contadorduzia
+Thu Dec 07 14:16:25 2023
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow Model Fmax Summary
+  6. Slow Model Setup Summary
+  7. Slow Model Hold Summary
+  8. Slow Model Recovery Summary
+  9. Slow Model Removal Summary
+ 10. Slow Model Minimum Pulse Width Summary
+ 11. Slow Model Setup: 'CLOCK_50'
+ 12. Slow Model Setup: 'divisor:comb_6|Q[23]'
+ 13. Slow Model Hold: 'CLOCK_50'
+ 14. Slow Model Hold: 'divisor:comb_6|Q[23]'
+ 15. Slow Model Minimum Pulse Width: 'CLOCK_50'
+ 16. Slow Model Minimum Pulse Width: 'divisor:comb_6|Q[23]'
+ 17. Setup Times
+ 18. Hold Times
+ 19. Clock to Output Times
+ 20. Minimum Clock to Output Times
+ 21. Propagation Delay
+ 22. Minimum Propagation Delay
+ 23. Fast Model Setup Summary
+ 24. Fast Model Hold Summary
+ 25. Fast Model Recovery Summary
+ 26. Fast Model Removal Summary
+ 27. Fast Model Minimum Pulse Width Summary
+ 28. Fast Model Setup: 'CLOCK_50'
+ 29. Fast Model Setup: 'divisor:comb_6|Q[23]'
+ 30. Fast Model Hold: 'CLOCK_50'
+ 31. Fast Model Hold: 'divisor:comb_6|Q[23]'
+ 32. Fast Model Minimum Pulse Width: 'CLOCK_50'
+ 33. Fast Model Minimum Pulse Width: 'divisor:comb_6|Q[23]'
+ 34. Setup Times
+ 35. Hold Times
+ 36. Clock to Output Times
+ 37. Minimum Clock to Output Times
+ 38. Propagation Delay
+ 39. Minimum Propagation Delay
+ 40. Multicorner Timing Analysis Summary
+ 41. Setup Times
+ 42. Hold Times
+ 43. Clock to Output Times
+ 44. Minimum Clock to Output Times
+ 45. Progagation Delay
+ 46. Minimum Progagation Delay
+ 47. Setup Transfers
+ 48. Hold Transfers
+ 49. Report TCCS
+ 50. Report RSKM
+ 51. Unconstrained Paths
+ 52. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; contadorduzia                                                     ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C35F672C6                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 4      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                                                     ;
++----------------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+--------------------------+
+; Clock Name           ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets                  ;
++----------------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+--------------------------+
+; CLOCK_50             ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { CLOCK_50 }             ;
+; divisor:comb_6|Q[23] ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { divisor:comb_6|Q[23] } ;
++----------------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+--------------------------+
+
+
++------------------------------------------------------------+
+; Slow Model Fmax Summary                                    ;
++------------+-----------------+----------------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name           ; Note ;
++------------+-----------------+----------------------+------+
+; 314.07 MHz ; 314.07 MHz      ; CLOCK_50             ;      ;
+; 416.67 MHz ; 416.67 MHz      ; divisor:comb_6|Q[23] ;      ;
++------------+-----------------+----------------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++-----------------------------------------------+
+; Slow Model Setup Summary                      ;
++----------------------+--------+---------------+
+; Clock                ; Slack  ; End Point TNS ;
++----------------------+--------+---------------+
+; CLOCK_50             ; -2.184 ; -29.214       ;
+; divisor:comb_6|Q[23] ; -1.400 ; -5.586        ;
++----------------------+--------+---------------+
+
+
++-----------------------------------------------+
+; Slow Model Hold Summary                       ;
++----------------------+--------+---------------+
+; Clock                ; Slack  ; End Point TNS ;
++----------------------+--------+---------------+
+; CLOCK_50             ; -2.402 ; -2.402        ;
+; divisor:comb_6|Q[23] ; 0.391  ; 0.000         ;
++----------------------+--------+---------------+
+
+
+-------------------------------
+; Slow Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Slow Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++-----------------------------------------------+
+; Slow Model Minimum Pulse Width Summary        ;
++----------------------+--------+---------------+
+; Clock                ; Slack  ; End Point TNS ;
++----------------------+--------+---------------+
+; CLOCK_50             ; -1.380 ; -25.380       ;
+; divisor:comb_6|Q[23] ; -0.500 ; -4.000        ;
++----------------------+--------+---------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'CLOCK_50'                                                                                               ;
++--------+----------------------+----------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node            ; To Node              ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+----------------------+----------------------+--------------+-------------+--------------+------------+------------+
+; -2.184 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 3.222      ;
+; -2.144 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 3.182      ;
+; -2.113 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 3.151      ;
+; -2.113 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 3.151      ;
+; -2.073 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 3.111      ;
+; -2.042 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 3.080      ;
+; -2.042 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 3.080      ;
+; -2.003 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 3.041      ;
+; -2.002 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 3.040      ;
+; -1.971 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 3.009      ;
+; -1.971 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 3.009      ;
+; -1.932 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.970      ;
+; -1.931 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.969      ;
+; -1.900 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.938      ;
+; -1.886 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.924      ;
+; -1.861 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.899      ;
+; -1.815 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.853      ;
+; -1.812 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.850      ;
+; -1.790 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.828      ;
+; -1.775 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.813      ;
+; -1.772 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.810      ;
+; -1.744 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.782      ;
+; -1.744 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.782      ;
+; -1.741 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.779      ;
+; -1.741 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.779      ;
+; -1.704 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.742      ;
+; -1.701 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.739      ;
+; -1.673 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.711      ;
+; -1.673 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.711      ;
+; -1.670 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.708      ;
+; -1.670 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.708      ;
+; -1.634 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.672      ;
+; -1.633 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.671      ;
+; -1.631 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.669      ;
+; -1.630 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.668      ;
+; -1.602 ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.640      ;
+; -1.602 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.640      ;
+; -1.599 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.637      ;
+; -1.599 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.637      ;
+; -1.563 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.601      ;
+; -1.562 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.600      ;
+; -1.560 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.598      ;
+; -1.559 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.597      ;
+; -1.531 ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.569      ;
+; -1.531 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.569      ;
+; -1.528 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[15] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.566      ;
+; -1.528 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.566      ;
+; -1.514 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.552      ;
+; -1.496 ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.534      ;
+; -1.492 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.530      ;
+; -1.489 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.527      ;
+; -1.488 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[15] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.526      ;
+; -1.460 ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.498      ;
+; -1.457 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[14] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.495      ;
+; -1.457 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[15] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.495      ;
+; -1.443 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.481      ;
+; -1.425 ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.463      ;
+; -1.425 ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.463      ;
+; -1.421 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.459      ;
+; -1.418 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.456      ;
+; -1.417 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[14] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.455      ;
+; -1.403 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.441      ;
+; -1.389 ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.427      ;
+; -1.386 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[13] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.424      ;
+; -1.386 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[14] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.424      ;
+; -1.372 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.410      ;
+; -1.372 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.410      ;
+; -1.371 ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.409      ;
+; -1.354 ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.392      ;
+; -1.354 ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.392      ;
+; -1.347 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[15] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.385      ;
+; -1.346 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[13] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.384      ;
+; -1.332 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.370      ;
+; -1.315 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[12] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.353      ;
+; -1.315 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[13] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.353      ;
+; -1.301 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.339      ;
+; -1.301 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.339      ;
+; -1.300 ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.338      ;
+; -1.283 ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.321      ;
+; -1.283 ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.321      ;
+; -1.276 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[14] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.314      ;
+; -1.275 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[12] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.313      ;
+; -1.262 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.300      ;
+; -1.261 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.299      ;
+; -1.244 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[12] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.282      ;
+; -1.230 ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.268      ;
+; -1.230 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.268      ;
+; -1.230 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[15] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.268      ;
+; -1.229 ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.267      ;
+; -1.212 ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.250      ;
+; -1.205 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[13] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.243      ;
+; -1.199 ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.000      ; 2.235      ;
+; -1.191 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.229      ;
+; -1.190 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.228      ;
+; -1.171 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[11] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.000      ; 2.207      ;
+; -1.159 ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.197      ;
+; -1.159 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.197      ;
+; -1.159 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[14] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.197      ;
+; -1.158 ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.002      ; 2.196      ;
+; -1.137 ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.000      ; 2.173      ;
++--------+----------------------+----------------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'divisor:comb_6|Q[23]'                                                                                        ;
++--------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+; Slack  ; From Node      ; To Node        ; Launch Clock         ; Latch Clock          ; Relationship ; Clock Skew ; Data Delay ;
++--------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+; -1.400 ; Q[2]~_emulated ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.436      ;
+; -1.399 ; Q[2]~_emulated ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.435      ;
+; -1.397 ; Q[2]~_emulated ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.433      ;
+; -1.390 ; Q[2]~_emulated ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.426      ;
+; -1.177 ; Q[1]           ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.213      ;
+; -1.177 ; Q[1]           ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.213      ;
+; -1.174 ; Q[0]           ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.210      ;
+; -1.174 ; Q[0]           ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.210      ;
+; -1.148 ; Q[1]           ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.184      ;
+; -1.145 ; Q[0]           ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.181      ;
+; -1.141 ; Q[1]           ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.177      ;
+; -1.138 ; Q[0]           ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 2.174      ;
+; -0.930 ; Q[3]~_emulated ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.966      ;
+; -0.930 ; Q[3]~_emulated ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.966      ;
+; -0.909 ; Q[3]~_emulated ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.945      ;
+; -0.902 ; Q[3]~_emulated ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.938      ;
++--------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'CLOCK_50'                                                                                                        ;
++--------+----------------------+----------------------+----------------------+-------------+--------------+------------+------------+
+; Slack  ; From Node            ; To Node              ; Launch Clock         ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+----------------------+----------------------+----------------------+-------------+--------------+------------+------------+
+; -2.402 ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; CLOCK_50    ; 0.000        ; 2.682      ; 0.796      ;
+; -1.902 ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; CLOCK_50    ; -0.500       ; 2.682      ; 0.796      ;
+; 0.391  ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[0]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.657      ;
+; 0.788  ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[3]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.054      ;
+; 0.788  ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[12] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.054      ;
+; 0.791  ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[1]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.057      ;
+; 0.794  ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[5]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.060      ;
+; 0.795  ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[7]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.061      ;
+; 0.797  ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[13] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.063      ;
+; 0.798  ; divisor:comb_6|Q[21] ; divisor:comb_6|Q[21] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.064      ;
+; 0.799  ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[9]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.065      ;
+; 0.799  ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[10] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.065      ;
+; 0.799  ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[11] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.065      ;
+; 0.799  ; divisor:comb_6|Q[14] ; divisor:comb_6|Q[14] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.065      ;
+; 0.799  ; divisor:comb_6|Q[16] ; divisor:comb_6|Q[16] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.065      ;
+; 0.799  ; divisor:comb_6|Q[19] ; divisor:comb_6|Q[19] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.065      ;
+; 0.827  ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[1]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.093      ;
+; 0.828  ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[2]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.094      ;
+; 0.828  ; divisor:comb_6|Q[20] ; divisor:comb_6|Q[20] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.094      ;
+; 0.828  ; divisor:comb_6|Q[22] ; divisor:comb_6|Q[22] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.094      ;
+; 0.831  ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[4]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.097      ;
+; 0.831  ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[6]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.097      ;
+; 0.831  ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[8]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.097      ;
+; 0.831  ; divisor:comb_6|Q[15] ; divisor:comb_6|Q[15] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.097      ;
+; 0.832  ; divisor:comb_6|Q[17] ; divisor:comb_6|Q[17] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.098      ;
+; 0.832  ; divisor:comb_6|Q[18] ; divisor:comb_6|Q[18] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.098      ;
+; 1.171  ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[13] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.437      ;
+; 1.174  ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[2]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.440      ;
+; 1.177  ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[6]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.443      ;
+; 1.178  ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[8]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.444      ;
+; 1.180  ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[14] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.446      ;
+; 1.181  ; divisor:comb_6|Q[21] ; divisor:comb_6|Q[22] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.447      ;
+; 1.182  ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[10] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.448      ;
+; 1.182  ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[11] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.448      ;
+; 1.182  ; divisor:comb_6|Q[14] ; divisor:comb_6|Q[15] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.448      ;
+; 1.182  ; divisor:comb_6|Q[16] ; divisor:comb_6|Q[17] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.448      ;
+; 1.214  ; divisor:comb_6|Q[22] ; divisor:comb_6|Q[23] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.480      ;
+; 1.214  ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[3]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.480      ;
+; 1.214  ; divisor:comb_6|Q[20] ; divisor:comb_6|Q[21] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.480      ;
+; 1.214  ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[2]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.480      ;
+; 1.217  ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[5]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.483      ;
+; 1.217  ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[7]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.483      ;
+; 1.217  ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[9]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.483      ;
+; 1.217  ; divisor:comb_6|Q[15] ; divisor:comb_6|Q[16] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.483      ;
+; 1.218  ; divisor:comb_6|Q[18] ; divisor:comb_6|Q[19] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.484      ;
+; 1.218  ; divisor:comb_6|Q[17] ; divisor:comb_6|Q[18] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.484      ;
+; 1.242  ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[14] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.508      ;
+; 1.245  ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[3]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.511      ;
+; 1.248  ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[7]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.514      ;
+; 1.249  ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[9]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.515      ;
+; 1.251  ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[15] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.517      ;
+; 1.252  ; divisor:comb_6|Q[21] ; divisor:comb_6|Q[23] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.518      ;
+; 1.253  ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[11] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.519      ;
+; 1.253  ; divisor:comb_6|Q[14] ; divisor:comb_6|Q[16] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.519      ;
+; 1.253  ; divisor:comb_6|Q[16] ; divisor:comb_6|Q[18] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.519      ;
+; 1.263  ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[4]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.529      ;
+; 1.272  ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[12] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.002      ; 1.540      ;
+; 1.274  ; divisor:comb_6|Q[19] ; divisor:comb_6|Q[20] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.540      ;
+; 1.285  ; divisor:comb_6|Q[20] ; divisor:comb_6|Q[22] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.551      ;
+; 1.285  ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[3]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.551      ;
+; 1.288  ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[6]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.554      ;
+; 1.288  ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[8]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.554      ;
+; 1.288  ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[10] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.554      ;
+; 1.288  ; divisor:comb_6|Q[15] ; divisor:comb_6|Q[17] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.554      ;
+; 1.289  ; divisor:comb_6|Q[17] ; divisor:comb_6|Q[19] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.555      ;
+; 1.313  ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[15] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.579      ;
+; 1.319  ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[8]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.585      ;
+; 1.320  ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[10] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.586      ;
+; 1.322  ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[16] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.588      ;
+; 1.324  ; divisor:comb_6|Q[14] ; divisor:comb_6|Q[17] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.590      ;
+; 1.324  ; divisor:comb_6|Q[16] ; divisor:comb_6|Q[19] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.590      ;
+; 1.326  ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[12] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.002      ; 1.594      ;
+; 1.334  ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[5]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.600      ;
+; 1.343  ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[13] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.002      ; 1.611      ;
+; 1.345  ; divisor:comb_6|Q[19] ; divisor:comb_6|Q[21] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.611      ;
+; 1.356  ; divisor:comb_6|Q[20] ; divisor:comb_6|Q[23] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.622      ;
+; 1.359  ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[7]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.625      ;
+; 1.359  ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[9]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.625      ;
+; 1.359  ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[11] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.625      ;
+; 1.359  ; divisor:comb_6|Q[15] ; divisor:comb_6|Q[18] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.625      ;
+; 1.373  ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[4]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.639      ;
+; 1.377  ; divisor:comb_6|Q[18] ; divisor:comb_6|Q[20] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.643      ;
+; 1.384  ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[16] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.650      ;
+; 1.390  ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[9]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.656      ;
+; 1.391  ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[11] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.657      ;
+; 1.393  ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[17] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.659      ;
+; 1.395  ; divisor:comb_6|Q[14] ; divisor:comb_6|Q[18] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.661      ;
+; 1.397  ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[12] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.002      ; 1.665      ;
+; 1.397  ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[13] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.002      ; 1.665      ;
+; 1.404  ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[4]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.670      ;
+; 1.405  ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[6]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.671      ;
+; 1.414  ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[14] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.002      ; 1.682      ;
+; 1.416  ; divisor:comb_6|Q[19] ; divisor:comb_6|Q[22] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.682      ;
+; 1.430  ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[8]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.696      ;
+; 1.430  ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[10] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.696      ;
+; 1.430  ; divisor:comb_6|Q[15] ; divisor:comb_6|Q[19] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.696      ;
+; 1.444  ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[5]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.710      ;
+; 1.444  ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[4]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.710      ;
+; 1.448  ; divisor:comb_6|Q[18] ; divisor:comb_6|Q[21] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.714      ;
+; 1.448  ; divisor:comb_6|Q[17] ; divisor:comb_6|Q[20] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 1.714      ;
++--------+----------------------+----------------------+----------------------+-------------+--------------+------------+------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'divisor:comb_6|Q[23]'                                                                                        ;
++-------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+; Slack ; From Node      ; To Node        ; Launch Clock         ; Latch Clock          ; Relationship ; Clock Skew ; Data Delay ;
++-------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+; 0.391 ; Q[0]           ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.657      ;
+; 1.358 ; Q[1]           ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 1.624      ;
+; 1.370 ; Q[3]~_emulated ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 1.636      ;
+; 1.390 ; Q[3]~_emulated ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 1.656      ;
+; 1.393 ; Q[3]~_emulated ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 1.659      ;
+; 1.596 ; Q[1]           ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 1.862      ;
+; 1.615 ; Q[2]~_emulated ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 1.881      ;
+; 1.634 ; Q[0]           ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 1.900      ;
+; 1.640 ; Q[1]           ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 1.906      ;
+; 1.667 ; Q[1]           ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 1.933      ;
+; 1.682 ; Q[3]~_emulated ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 1.948      ;
+; 1.701 ; Q[0]           ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 1.967      ;
+; 1.772 ; Q[0]           ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 2.038      ;
+; 1.839 ; Q[2]~_emulated ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 2.105      ;
+; 1.842 ; Q[2]~_emulated ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 2.108      ;
+; 1.998 ; Q[2]~_emulated ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 2.264      ;
++-------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'CLOCK_50'                                                                    ;
++--------+--------------+----------------+------------------+----------+------------+---------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock    ; Clock Edge ; Target                    ;
++--------+--------------+----------------+------------------+----------+------------+---------------------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; CLOCK_50 ; Rise       ; CLOCK_50                  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[0]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[0]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[10]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[10]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[11]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[11]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[12]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[12]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[13]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[13]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[14]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[14]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[15]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[15]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[16]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[16]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[17]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[17]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[18]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[18]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[19]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[19]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[1]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[1]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[20]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[20]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[21]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[21]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[22]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[22]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[23]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[23]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[2]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[2]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[3]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[3]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[4]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[4]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[5]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[5]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[6]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[6]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[7]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[7]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[8]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[8]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[9]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[9]       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; CLOCK_50|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; CLOCK_50|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; CLOCK_50~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; CLOCK_50~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; CLOCK_50~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; CLOCK_50~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[0]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[0]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[10]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[10]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[11]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[11]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[12]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[12]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[13]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[13]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[14]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[14]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[15]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[15]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[16]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[16]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[17]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[17]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[18]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[18]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[19]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[19]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[1]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[1]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[20]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[20]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[21]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[21]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[22]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[22]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[23]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[23]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[2]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[2]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[3]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[3]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[4]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[4]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[5]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[5]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[6]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[6]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[7]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[7]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[8]|clk           ;
++--------+--------------+----------------+------------------+----------+------------+---------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'divisor:comb_6|Q[23]'                                                                        ;
++--------+--------------+----------------+------------------+----------------------+------------+-------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock                ; Clock Edge ; Target                        ;
++--------+--------------+----------------+------------------+----------------------+------------+-------------------------------+
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[0]                          ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[0]                          ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[1]                          ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[1]                          ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[2]~_emulated                ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[2]~_emulated                ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[3]~_emulated                ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[3]~_emulated                ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[0]|clk                      ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[0]|clk                      ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[1]|clk                      ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[1]|clk                      ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[2]~_emulated|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[2]~_emulated|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[3]~_emulated|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[3]~_emulated|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]|regout           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]|regout           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]~clkctrl|outclk   ;
++--------+--------------+----------------+------------------+----------------------+------------+-------------------------------+
+
+
++--------------------------------------------------------------------------------------+
+; Setup Times                                                                          ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise  ; Fall  ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; SW[*]     ; divisor:comb_6|Q[23] ; 5.239 ; 5.239 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[0]    ; divisor:comb_6|Q[23] ; 5.239 ; 5.239 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[1]    ; divisor:comb_6|Q[23] ; 5.096 ; 5.096 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[10]   ; divisor:comb_6|Q[23] ; 2.026 ; 2.026 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+-------+-------+------------+----------------------+
+
+
++----------------------------------------------------------------------------------------+
+; Hold Times                                                                             ;
++-----------+----------------------+--------+--------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise   ; Fall   ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+--------+--------+------------+----------------------+
+; SW[*]     ; divisor:comb_6|Q[23] ; -1.308 ; -1.308 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[0]    ; divisor:comb_6|Q[23] ; -1.813 ; -1.813 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[1]    ; divisor:comb_6|Q[23] ; -4.068 ; -4.068 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[10]   ; divisor:comb_6|Q[23] ; -1.308 ; -1.308 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+--------+--------+------------+----------------------+
+
+
++--------------------------------------------------------------------------------------+
+; Clock to Output Times                                                                ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise  ; Fall  ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; HEX0[*]   ; divisor:comb_6|Q[23] ; 9.433 ; 9.433 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[0]  ; divisor:comb_6|Q[23] ; 9.433 ; 9.433 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[1]  ; divisor:comb_6|Q[23] ; 9.411 ; 9.411 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[2]  ; divisor:comb_6|Q[23] ; 9.400 ; 9.400 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[3]  ; divisor:comb_6|Q[23] ; 9.191 ; 9.191 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[4]  ; divisor:comb_6|Q[23] ; 9.187 ; 9.187 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[5]  ; divisor:comb_6|Q[23] ; 9.176 ; 9.176 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[6]  ; divisor:comb_6|Q[23] ; 9.175 ; 9.175 ; Rise       ; divisor:comb_6|Q[23] ;
+; HEX1[*]   ; divisor:comb_6|Q[23] ; 9.702 ; 9.702 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[0]  ; divisor:comb_6|Q[23] ; 9.252 ; 9.252 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[3]  ; divisor:comb_6|Q[23] ; 9.682 ; 9.682 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[4]  ; divisor:comb_6|Q[23] ; 9.702 ; 9.702 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[5]  ; divisor:comb_6|Q[23] ; 9.407 ; 9.407 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+-------+-------+------------+----------------------+
+
+
++--------------------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                                        ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise  ; Fall  ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; HEX0[*]   ; divisor:comb_6|Q[23] ; 6.796 ; 6.796 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[0]  ; divisor:comb_6|Q[23] ; 7.083 ; 7.083 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[1]  ; divisor:comb_6|Q[23] ; 7.049 ; 7.049 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[2]  ; divisor:comb_6|Q[23] ; 7.068 ; 7.068 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[3]  ; divisor:comb_6|Q[23] ; 6.826 ; 6.826 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[4]  ; divisor:comb_6|Q[23] ; 6.796 ; 6.796 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[5]  ; divisor:comb_6|Q[23] ; 6.819 ; 6.819 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[6]  ; divisor:comb_6|Q[23] ; 6.811 ; 6.811 ; Rise       ; divisor:comb_6|Q[23] ;
+; HEX1[*]   ; divisor:comb_6|Q[23] ; 8.605 ; 8.605 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[0]  ; divisor:comb_6|Q[23] ; 8.605 ; 8.605 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[3]  ; divisor:comb_6|Q[23] ; 9.038 ; 9.038 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[4]  ; divisor:comb_6|Q[23] ; 9.058 ; 9.058 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[5]  ; divisor:comb_6|Q[23] ; 8.763 ; 8.763 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+-------+-------+------------+----------------------+
+
+
++--------------------------------------------------------------+
+; Propagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; SW[0]      ; HEX0[0]     ; 12.272 ; 12.272 ; 12.272 ; 12.272 ;
+; SW[0]      ; HEX0[1]     ; 12.250 ; 12.250 ; 12.250 ; 12.250 ;
+; SW[0]      ; HEX0[2]     ; 12.239 ; 12.239 ; 12.239 ; 12.239 ;
+; SW[0]      ; HEX0[3]     ; 12.030 ; 12.030 ; 12.030 ; 12.030 ;
+; SW[0]      ; HEX0[4]     ; 12.026 ; 12.026 ; 12.026 ; 12.026 ;
+; SW[0]      ; HEX0[5]     ; 12.015 ; 12.015 ; 12.015 ; 12.015 ;
+; SW[0]      ; HEX0[6]     ; 12.014 ; 12.014 ; 12.014 ; 12.014 ;
+; SW[0]      ; HEX1[0]     ; 12.091 ;        ;        ; 12.091 ;
+; SW[0]      ; HEX1[3]     ; 12.521 ;        ;        ; 12.521 ;
+; SW[0]      ; HEX1[4]     ; 12.541 ;        ;        ; 12.541 ;
+; SW[0]      ; HEX1[5]     ; 12.246 ;        ;        ; 12.246 ;
+; SW[1]      ; HEX0[0]     ; 12.129 ; 12.129 ; 12.129 ; 12.129 ;
+; SW[1]      ; HEX0[1]     ; 12.107 ; 12.107 ; 12.107 ; 12.107 ;
+; SW[1]      ; HEX0[2]     ; 12.096 ; 12.096 ; 12.096 ; 12.096 ;
+; SW[1]      ; HEX0[3]     ; 11.887 ; 11.887 ; 11.887 ; 11.887 ;
+; SW[1]      ; HEX0[4]     ; 11.883 ; 11.883 ; 11.883 ; 11.883 ;
+; SW[1]      ; HEX0[5]     ; 11.872 ; 11.872 ; 11.872 ; 11.872 ;
+; SW[1]      ; HEX0[6]     ; 11.871 ; 11.871 ; 11.871 ; 11.871 ;
+; SW[1]      ; HEX1[0]     ;        ; 11.948 ; 11.948 ;        ;
+; SW[1]      ; HEX1[3]     ;        ; 12.378 ; 12.378 ;        ;
+; SW[1]      ; HEX1[4]     ;        ; 12.398 ; 12.398 ;        ;
+; SW[1]      ; HEX1[5]     ;        ; 12.103 ; 12.103 ;        ;
++------------+-------------+--------+--------+--------+--------+
+
+
++--------------------------------------------------------------+
+; Minimum Propagation Delay                                    ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; SW[0]      ; HEX0[0]     ; 8.463  ; 8.463  ; 8.463  ; 8.463  ;
+; SW[0]      ; HEX0[1]     ; 8.442  ; 9.166  ; 9.166  ; 8.442  ;
+; SW[0]      ; HEX0[2]     ; 8.458  ; 8.562  ; 8.562  ; 8.458  ;
+; SW[0]      ; HEX0[3]     ; 8.223  ; 8.223  ; 8.223  ; 8.223  ;
+; SW[0]      ; HEX0[4]     ; 8.219  ; 8.943  ; 8.943  ; 8.219  ;
+; SW[0]      ; HEX0[5]     ; 8.208  ; 8.208  ; 8.208  ; 8.208  ;
+; SW[0]      ; HEX0[6]     ; 8.206  ; 8.206  ; 8.206  ; 8.206  ;
+; SW[0]      ; HEX1[0]     ; 9.233  ;        ;        ; 9.233  ;
+; SW[0]      ; HEX1[3]     ; 9.633  ;        ;        ; 9.633  ;
+; SW[0]      ; HEX1[4]     ; 9.653  ;        ;        ; 9.653  ;
+; SW[0]      ; HEX1[5]     ; 9.358  ;        ;        ; 9.358  ;
+; SW[1]      ; HEX0[0]     ; 10.718 ; 10.718 ; 10.718 ; 10.718 ;
+; SW[1]      ; HEX0[1]     ; 11.421 ; 10.697 ; 10.697 ; 11.421 ;
+; SW[1]      ; HEX0[2]     ; 10.817 ; 10.713 ; 10.713 ; 10.817 ;
+; SW[1]      ; HEX0[3]     ; 10.478 ; 10.478 ; 10.478 ; 10.478 ;
+; SW[1]      ; HEX0[4]     ; 11.198 ; 10.474 ; 10.474 ; 11.198 ;
+; SW[1]      ; HEX0[5]     ; 10.463 ; 10.463 ; 10.463 ; 10.463 ;
+; SW[1]      ; HEX0[6]     ; 10.461 ; 10.461 ; 10.461 ; 10.461 ;
+; SW[1]      ; HEX1[0]     ;        ; 11.488 ; 11.488 ;        ;
+; SW[1]      ; HEX1[3]     ;        ; 11.888 ; 11.888 ;        ;
+; SW[1]      ; HEX1[4]     ;        ; 11.908 ; 11.908 ;        ;
+; SW[1]      ; HEX1[5]     ;        ; 11.613 ; 11.613 ;        ;
++------------+-------------+--------+--------+--------+--------+
+
+
++-----------------------------------------------+
+; Fast Model Setup Summary                      ;
++----------------------+--------+---------------+
+; Clock                ; Slack  ; End Point TNS ;
++----------------------+--------+---------------+
+; CLOCK_50             ; -0.531 ; -3.591        ;
+; divisor:comb_6|Q[23] ; -0.079 ; -0.286        ;
++----------------------+--------+---------------+
+
+
++-----------------------------------------------+
+; Fast Model Hold Summary                       ;
++----------------------+--------+---------------+
+; Clock                ; Slack  ; End Point TNS ;
++----------------------+--------+---------------+
+; CLOCK_50             ; -1.557 ; -1.557        ;
+; divisor:comb_6|Q[23] ; 0.215  ; 0.000         ;
++----------------------+--------+---------------+
+
+
+-------------------------------
+; Fast Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Fast Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++-----------------------------------------------+
+; Fast Model Minimum Pulse Width Summary        ;
++----------------------+--------+---------------+
+; Clock                ; Slack  ; End Point TNS ;
++----------------------+--------+---------------+
+; CLOCK_50             ; -1.380 ; -25.380       ;
+; divisor:comb_6|Q[23] ; -0.500 ; -4.000        ;
++----------------------+--------+---------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'CLOCK_50'                                                                                               ;
++--------+----------------------+----------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node            ; To Node              ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+----------------------+----------------------+--------------+-------------+--------------+------------+------------+
+; -0.531 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.564      ;
+; -0.517 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.550      ;
+; -0.496 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.529      ;
+; -0.496 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.529      ;
+; -0.482 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.515      ;
+; -0.461 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.494      ;
+; -0.461 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.494      ;
+; -0.447 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.480      ;
+; -0.442 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.475      ;
+; -0.426 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.459      ;
+; -0.426 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.459      ;
+; -0.412 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.445      ;
+; -0.407 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.440      ;
+; -0.391 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.424      ;
+; -0.372 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.405      ;
+; -0.369 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.402      ;
+; -0.337 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.370      ;
+; -0.334 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.367      ;
+; -0.332 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.365      ;
+; -0.319 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.352      ;
+; -0.318 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.351      ;
+; -0.299 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.332      ;
+; -0.299 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.332      ;
+; -0.297 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.330      ;
+; -0.297 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.330      ;
+; -0.284 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.317      ;
+; -0.283 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.316      ;
+; -0.264 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.297      ;
+; -0.264 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.297      ;
+; -0.262 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.295      ;
+; -0.262 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.295      ;
+; -0.249 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.282      ;
+; -0.249 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.282      ;
+; -0.248 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.281      ;
+; -0.243 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.276      ;
+; -0.230 ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.263      ;
+; -0.229 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.262      ;
+; -0.227 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.260      ;
+; -0.227 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.260      ;
+; -0.214 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.247      ;
+; -0.214 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.247      ;
+; -0.213 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.246      ;
+; -0.208 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.241      ;
+; -0.195 ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.228      ;
+; -0.194 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.227      ;
+; -0.192 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[15] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.225      ;
+; -0.192 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.225      ;
+; -0.182 ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.215      ;
+; -0.179 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.212      ;
+; -0.178 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[15] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.211      ;
+; -0.173 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.206      ;
+; -0.170 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.203      ;
+; -0.160 ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.193      ;
+; -0.157 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[14] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.190      ;
+; -0.157 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[15] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.190      ;
+; -0.147 ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.180      ;
+; -0.147 ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.180      ;
+; -0.144 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.177      ;
+; -0.143 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[14] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.176      ;
+; -0.138 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.171      ;
+; -0.135 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.168      ;
+; -0.125 ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.158      ;
+; -0.122 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[13] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.155      ;
+; -0.122 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[14] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.155      ;
+; -0.120 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.153      ;
+; -0.112 ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.145      ;
+; -0.112 ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.145      ;
+; -0.108 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[13] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.141      ;
+; -0.107 ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.140      ;
+; -0.103 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[15] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.136      ;
+; -0.100 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.133      ;
+; -0.100 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.133      ;
+; -0.087 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[12] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.120      ;
+; -0.087 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[13] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.120      ;
+; -0.085 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.118      ;
+; -0.077 ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.110      ;
+; -0.077 ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.110      ;
+; -0.073 ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[12] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.106      ;
+; -0.072 ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[22] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.105      ;
+; -0.068 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[14] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.101      ;
+; -0.065 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.098      ;
+; -0.065 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.098      ;
+; -0.052 ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[12] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.085      ;
+; -0.050 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.083      ;
+; -0.050 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.083      ;
+; -0.042 ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.075      ;
+; -0.037 ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[21] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.070      ;
+; -0.033 ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[13] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.066      ;
+; -0.031 ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[19] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.064      ;
+; -0.030 ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[17] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.063      ;
+; -0.030 ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[15] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.063      ;
+; -0.020 ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[23] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.000      ; 1.052      ;
+; -0.015 ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.048      ;
+; -0.015 ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.048      ;
+; -0.002 ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[20] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.035      ;
+; -0.001 ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[11] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.000      ; 1.033      ;
+; 0.002  ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[12] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.031      ;
+; 0.004  ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[18] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.029      ;
+; 0.005  ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[16] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.028      ;
+; 0.005  ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[14] ; CLOCK_50     ; CLOCK_50    ; 1.000        ; 0.001      ; 1.028      ;
++--------+----------------------+----------------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'divisor:comb_6|Q[23]'                                                                                        ;
++--------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+; Slack  ; From Node      ; To Node        ; Launch Clock         ; Latch Clock          ; Relationship ; Clock Skew ; Data Delay ;
++--------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+; -0.079 ; Q[2]~_emulated ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.111      ;
+; -0.078 ; Q[2]~_emulated ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.110      ;
+; -0.068 ; Q[2]~_emulated ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.100      ;
+; -0.061 ; Q[2]~_emulated ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.093      ;
+; 0.003  ; Q[1]           ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.029      ;
+; 0.004  ; Q[1]           ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.028      ;
+; 0.017  ; Q[0]           ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.015      ;
+; 0.018  ; Q[0]           ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 1.014      ;
+; 0.042  ; Q[1]           ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 0.990      ;
+; 0.049  ; Q[1]           ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 0.983      ;
+; 0.056  ; Q[0]           ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 0.976      ;
+; 0.063  ; Q[0]           ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 0.969      ;
+; 0.116  ; Q[3]~_emulated ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 0.916      ;
+; 0.116  ; Q[3]~_emulated ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 0.916      ;
+; 0.117  ; Q[3]~_emulated ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 0.915      ;
+; 0.124  ; Q[3]~_emulated ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 1.000        ; 0.000      ; 0.908      ;
++--------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'CLOCK_50'                                                                                                        ;
++--------+----------------------+----------------------+----------------------+-------------+--------------+------------+------------+
+; Slack  ; From Node            ; To Node              ; Launch Clock         ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+----------------------+----------------------+----------------------+-------------+--------------+------------+------------+
+; -1.557 ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; CLOCK_50    ; 0.000        ; 1.659      ; 0.395      ;
+; -1.057 ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; CLOCK_50    ; -0.500       ; 1.659      ; 0.395      ;
+; 0.215  ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[0]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.367      ;
+; 0.353  ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[12] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.505      ;
+; 0.354  ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[3]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.506      ;
+; 0.356  ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[5]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.508      ;
+; 0.356  ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[7]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.508      ;
+; 0.357  ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[13] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.509      ;
+; 0.358  ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[1]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.510      ;
+; 0.358  ; divisor:comb_6|Q[14] ; divisor:comb_6|Q[14] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.510      ;
+; 0.358  ; divisor:comb_6|Q[21] ; divisor:comb_6|Q[21] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.510      ;
+; 0.359  ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[9]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.511      ;
+; 0.359  ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[10] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.511      ;
+; 0.359  ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[11] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.511      ;
+; 0.359  ; divisor:comb_6|Q[16] ; divisor:comb_6|Q[16] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.511      ;
+; 0.359  ; divisor:comb_6|Q[19] ; divisor:comb_6|Q[19] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.511      ;
+; 0.367  ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[2]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.519      ;
+; 0.367  ; divisor:comb_6|Q[20] ; divisor:comb_6|Q[20] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.519      ;
+; 0.367  ; divisor:comb_6|Q[22] ; divisor:comb_6|Q[22] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.519      ;
+; 0.367  ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[1]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.519      ;
+; 0.369  ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[4]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.521      ;
+; 0.369  ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[6]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.521      ;
+; 0.369  ; divisor:comb_6|Q[15] ; divisor:comb_6|Q[15] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.521      ;
+; 0.370  ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[8]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.522      ;
+; 0.370  ; divisor:comb_6|Q[17] ; divisor:comb_6|Q[17] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.522      ;
+; 0.370  ; divisor:comb_6|Q[18] ; divisor:comb_6|Q[18] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.522      ;
+; 0.491  ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[13] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.643      ;
+; 0.493  ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[2]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.645      ;
+; 0.494  ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[6]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.646      ;
+; 0.494  ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[8]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.646      ;
+; 0.495  ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[14] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.647      ;
+; 0.496  ; divisor:comb_6|Q[21] ; divisor:comb_6|Q[22] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.648      ;
+; 0.496  ; divisor:comb_6|Q[14] ; divisor:comb_6|Q[15] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.648      ;
+; 0.497  ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[10] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.649      ;
+; 0.497  ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[11] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.649      ;
+; 0.497  ; divisor:comb_6|Q[16] ; divisor:comb_6|Q[17] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.649      ;
+; 0.507  ; divisor:comb_6|Q[22] ; divisor:comb_6|Q[23] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.659      ;
+; 0.507  ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[3]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.659      ;
+; 0.507  ; divisor:comb_6|Q[20] ; divisor:comb_6|Q[21] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.659      ;
+; 0.507  ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[2]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.659      ;
+; 0.509  ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[5]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.661      ;
+; 0.509  ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[7]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.661      ;
+; 0.509  ; divisor:comb_6|Q[15] ; divisor:comb_6|Q[16] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.661      ;
+; 0.510  ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[9]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.662      ;
+; 0.510  ; divisor:comb_6|Q[18] ; divisor:comb_6|Q[19] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.662      ;
+; 0.510  ; divisor:comb_6|Q[17] ; divisor:comb_6|Q[18] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.662      ;
+; 0.526  ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[14] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.678      ;
+; 0.528  ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[3]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.680      ;
+; 0.529  ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[7]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.681      ;
+; 0.529  ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[9]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.681      ;
+; 0.530  ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[15] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.682      ;
+; 0.531  ; divisor:comb_6|Q[21] ; divisor:comb_6|Q[23] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.683      ;
+; 0.531  ; divisor:comb_6|Q[14] ; divisor:comb_6|Q[16] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.683      ;
+; 0.532  ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[11] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.684      ;
+; 0.532  ; divisor:comb_6|Q[16] ; divisor:comb_6|Q[18] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.684      ;
+; 0.542  ; divisor:comb_6|Q[20] ; divisor:comb_6|Q[22] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.694      ;
+; 0.542  ; divisor:comb_6|Q[1]  ; divisor:comb_6|Q[3]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.694      ;
+; 0.543  ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[12] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.001      ; 0.696      ;
+; 0.544  ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[6]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.696      ;
+; 0.544  ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[8]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.696      ;
+; 0.544  ; divisor:comb_6|Q[15] ; divisor:comb_6|Q[17] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.696      ;
+; 0.545  ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[10] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.697      ;
+; 0.545  ; divisor:comb_6|Q[17] ; divisor:comb_6|Q[19] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.697      ;
+; 0.547  ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[4]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.699      ;
+; 0.552  ; divisor:comb_6|Q[19] ; divisor:comb_6|Q[20] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.704      ;
+; 0.561  ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[15] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.713      ;
+; 0.564  ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[8]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.716      ;
+; 0.564  ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[10] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.716      ;
+; 0.565  ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[16] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.717      ;
+; 0.566  ; divisor:comb_6|Q[14] ; divisor:comb_6|Q[17] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.718      ;
+; 0.567  ; divisor:comb_6|Q[16] ; divisor:comb_6|Q[19] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.719      ;
+; 0.577  ; divisor:comb_6|Q[20] ; divisor:comb_6|Q[23] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.729      ;
+; 0.578  ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[13] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.001      ; 0.731      ;
+; 0.579  ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[7]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.731      ;
+; 0.579  ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[9]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.731      ;
+; 0.579  ; divisor:comb_6|Q[15] ; divisor:comb_6|Q[18] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.731      ;
+; 0.580  ; divisor:comb_6|Q[8]  ; divisor:comb_6|Q[11] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.732      ;
+; 0.582  ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[5]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.734      ;
+; 0.583  ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[12] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.001      ; 0.736      ;
+; 0.587  ; divisor:comb_6|Q[19] ; divisor:comb_6|Q[21] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.739      ;
+; 0.596  ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[16] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.748      ;
+; 0.599  ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[9]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.751      ;
+; 0.599  ; divisor:comb_6|Q[7]  ; divisor:comb_6|Q[11] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.751      ;
+; 0.600  ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[17] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.752      ;
+; 0.601  ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[4]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.753      ;
+; 0.601  ; divisor:comb_6|Q[14] ; divisor:comb_6|Q[18] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.753      ;
+; 0.604  ; divisor:comb_6|Q[18] ; divisor:comb_6|Q[20] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.756      ;
+; 0.613  ; divisor:comb_6|Q[11] ; divisor:comb_6|Q[14] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.001      ; 0.766      ;
+; 0.614  ; divisor:comb_6|Q[4]  ; divisor:comb_6|Q[8]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.766      ;
+; 0.614  ; divisor:comb_6|Q[6]  ; divisor:comb_6|Q[10] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.766      ;
+; 0.614  ; divisor:comb_6|Q[15] ; divisor:comb_6|Q[19] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.766      ;
+; 0.617  ; divisor:comb_6|Q[3]  ; divisor:comb_6|Q[6]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.769      ;
+; 0.618  ; divisor:comb_6|Q[10] ; divisor:comb_6|Q[13] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.001      ; 0.771      ;
+; 0.618  ; divisor:comb_6|Q[9]  ; divisor:comb_6|Q[12] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.001      ; 0.771      ;
+; 0.622  ; divisor:comb_6|Q[19] ; divisor:comb_6|Q[22] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.774      ;
+; 0.622  ; divisor:comb_6|Q[0]  ; divisor:comb_6|Q[4]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.774      ;
+; 0.631  ; divisor:comb_6|Q[12] ; divisor:comb_6|Q[17] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.783      ;
+; 0.634  ; divisor:comb_6|Q[5]  ; divisor:comb_6|Q[10] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.786      ;
+; 0.635  ; divisor:comb_6|Q[13] ; divisor:comb_6|Q[18] ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.787      ;
+; 0.636  ; divisor:comb_6|Q[2]  ; divisor:comb_6|Q[5]  ; CLOCK_50             ; CLOCK_50    ; 0.000        ; 0.000      ; 0.788      ;
++--------+----------------------+----------------------+----------------------+-------------+--------------+------------+------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'divisor:comb_6|Q[23]'                                                                                        ;
++-------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+; Slack ; From Node      ; To Node        ; Launch Clock         ; Latch Clock          ; Relationship ; Clock Skew ; Data Delay ;
++-------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+; 0.215 ; Q[0]           ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.367      ;
+; 0.605 ; Q[3]~_emulated ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.757      ;
+; 0.614 ; Q[3]~_emulated ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.766      ;
+; 0.617 ; Q[3]~_emulated ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.769      ;
+; 0.617 ; Q[1]           ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.769      ;
+; 0.671 ; Q[1]           ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.823      ;
+; 0.702 ; Q[2]~_emulated ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.854      ;
+; 0.706 ; Q[1]           ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.858      ;
+; 0.719 ; Q[0]           ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.871      ;
+; 0.732 ; Q[0]           ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.884      ;
+; 0.745 ; Q[3]~_emulated ; Q[2]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.897      ;
+; 0.749 ; Q[1]           ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.901      ;
+; 0.754 ; Q[0]           ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.906      ;
+; 0.828 ; Q[2]~_emulated ; Q[1]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.980      ;
+; 0.831 ; Q[2]~_emulated ; Q[0]           ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.983      ;
+; 0.840 ; Q[2]~_emulated ; Q[3]~_emulated ; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 0.000        ; 0.000      ; 0.992      ;
++-------+----------------+----------------+----------------------+----------------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'CLOCK_50'                                                                    ;
++--------+--------------+----------------+------------------+----------+------------+---------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock    ; Clock Edge ; Target                    ;
++--------+--------------+----------------+------------------+----------+------------+---------------------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; CLOCK_50 ; Rise       ; CLOCK_50                  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[0]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[0]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[10]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[10]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[11]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[11]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[12]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[12]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[13]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[13]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[14]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[14]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[15]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[15]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[16]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[16]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[17]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[17]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[18]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[18]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[19]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[19]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[1]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[1]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[20]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[20]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[21]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[21]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[22]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[22]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[23]      ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[23]      ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[2]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[2]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[3]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[3]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[4]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[4]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[5]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[5]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[6]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[6]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[7]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[7]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[8]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[8]       ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[9]       ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; divisor:comb_6|Q[9]       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; CLOCK_50|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; CLOCK_50|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; CLOCK_50~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; CLOCK_50~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; CLOCK_50~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; CLOCK_50~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[0]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[0]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[10]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[10]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[11]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[11]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[12]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[12]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[13]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[13]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[14]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[14]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[15]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[15]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[16]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[16]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[17]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[17]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[18]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[18]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[19]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[19]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[1]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[1]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[20]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[20]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[21]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[21]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[22]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[22]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[23]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[23]|clk          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[2]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[2]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[3]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[3]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[4]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[4]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[5]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[5]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[6]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[6]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[7]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; CLOCK_50 ; Rise       ; comb_6|Q[7]|clk           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; CLOCK_50 ; Rise       ; comb_6|Q[8]|clk           ;
++--------+--------------+----------------+------------------+----------+------------+---------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'divisor:comb_6|Q[23]'                                                                        ;
++--------+--------------+----------------+------------------+----------------------+------------+-------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock                ; Clock Edge ; Target                        ;
++--------+--------------+----------------+------------------+----------------------+------------+-------------------------------+
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[0]                          ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[0]                          ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[1]                          ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[1]                          ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[2]~_emulated                ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[2]~_emulated                ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[3]~_emulated                ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[3]~_emulated                ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[0]|clk                      ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[0]|clk                      ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[1]|clk                      ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[1]|clk                      ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[2]~_emulated|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[2]~_emulated|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; Q[3]~_emulated|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; Q[3]~_emulated|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]|regout           ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]|regout           ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; divisor:comb_6|Q[23] ; Rise       ; comb_6|Q[23]~clkctrl|outclk   ;
++--------+--------------+----------------+------------------+----------------------+------------+-------------------------------+
+
+
++--------------------------------------------------------------------------------------+
+; Setup Times                                                                          ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise  ; Fall  ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; SW[*]     ; divisor:comb_6|Q[23] ; 2.259 ; 2.259 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[0]    ; divisor:comb_6|Q[23] ; 2.259 ; 2.259 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[1]    ; divisor:comb_6|Q[23] ; 2.173 ; 2.173 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[10]   ; divisor:comb_6|Q[23] ; 0.713 ; 0.713 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+-------+-------+------------+----------------------+
+
+
++----------------------------------------------------------------------------------------+
+; Hold Times                                                                             ;
++-----------+----------------------+--------+--------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise   ; Fall   ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+--------+--------+------------+----------------------+
+; SW[*]     ; divisor:comb_6|Q[23] ; -0.419 ; -0.419 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[0]    ; divisor:comb_6|Q[23] ; -0.659 ; -0.659 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[1]    ; divisor:comb_6|Q[23] ; -1.699 ; -1.699 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[10]   ; divisor:comb_6|Q[23] ; -0.419 ; -0.419 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+--------+--------+------------+----------------------+
+
+
++--------------------------------------------------------------------------------------+
+; Clock to Output Times                                                                ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise  ; Fall  ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; HEX0[*]   ; divisor:comb_6|Q[23] ; 4.871 ; 4.871 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[0]  ; divisor:comb_6|Q[23] ; 4.871 ; 4.871 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[1]  ; divisor:comb_6|Q[23] ; 4.841 ; 4.841 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[2]  ; divisor:comb_6|Q[23] ; 4.856 ; 4.856 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[3]  ; divisor:comb_6|Q[23] ; 4.755 ; 4.755 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[4]  ; divisor:comb_6|Q[23] ; 4.749 ; 4.749 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[5]  ; divisor:comb_6|Q[23] ; 4.742 ; 4.742 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[6]  ; divisor:comb_6|Q[23] ; 4.739 ; 4.739 ; Rise       ; divisor:comb_6|Q[23] ;
+; HEX1[*]   ; divisor:comb_6|Q[23] ; 4.990 ; 4.990 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[0]  ; divisor:comb_6|Q[23] ; 4.844 ; 4.844 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[3]  ; divisor:comb_6|Q[23] ; 4.970 ; 4.970 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[4]  ; divisor:comb_6|Q[23] ; 4.990 ; 4.990 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[5]  ; divisor:comb_6|Q[23] ; 4.855 ; 4.855 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+-------+-------+------------+----------------------+
+
+
++--------------------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                                        ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise  ; Fall  ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; HEX0[*]   ; divisor:comb_6|Q[23] ; 3.753 ; 3.753 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[0]  ; divisor:comb_6|Q[23] ; 3.893 ; 3.893 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[1]  ; divisor:comb_6|Q[23] ; 3.856 ; 3.856 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[2]  ; divisor:comb_6|Q[23] ; 3.874 ; 3.874 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[3]  ; divisor:comb_6|Q[23] ; 3.765 ; 3.765 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[4]  ; divisor:comb_6|Q[23] ; 3.766 ; 3.766 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[5]  ; divisor:comb_6|Q[23] ; 3.760 ; 3.760 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[6]  ; divisor:comb_6|Q[23] ; 3.753 ; 3.753 ; Rise       ; divisor:comb_6|Q[23] ;
+; HEX1[*]   ; divisor:comb_6|Q[23] ; 4.568 ; 4.568 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[0]  ; divisor:comb_6|Q[23] ; 4.568 ; 4.568 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[3]  ; divisor:comb_6|Q[23] ; 4.695 ; 4.695 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[4]  ; divisor:comb_6|Q[23] ; 4.715 ; 4.715 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[5]  ; divisor:comb_6|Q[23] ; 4.580 ; 4.580 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+-------+-------+------------+----------------------+
+
+
++----------------------------------------------------------+
+; Propagation Delay                                        ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; SW[0]      ; HEX0[0]     ; 6.051 ; 6.051 ; 6.051 ; 6.051 ;
+; SW[0]      ; HEX0[1]     ; 6.021 ; 6.021 ; 6.021 ; 6.021 ;
+; SW[0]      ; HEX0[2]     ; 6.036 ; 6.036 ; 6.036 ; 6.036 ;
+; SW[0]      ; HEX0[3]     ; 5.935 ; 5.935 ; 5.935 ; 5.935 ;
+; SW[0]      ; HEX0[4]     ; 5.929 ; 5.929 ; 5.929 ; 5.929 ;
+; SW[0]      ; HEX0[5]     ; 5.922 ; 5.922 ; 5.922 ; 5.922 ;
+; SW[0]      ; HEX0[6]     ; 5.919 ; 5.919 ; 5.919 ; 5.919 ;
+; SW[0]      ; HEX1[0]     ; 6.024 ;       ;       ; 6.024 ;
+; SW[0]      ; HEX1[3]     ; 6.150 ;       ;       ; 6.150 ;
+; SW[0]      ; HEX1[4]     ; 6.170 ;       ;       ; 6.170 ;
+; SW[0]      ; HEX1[5]     ; 6.035 ;       ;       ; 6.035 ;
+; SW[1]      ; HEX0[0]     ; 5.965 ; 5.965 ; 5.965 ; 5.965 ;
+; SW[1]      ; HEX0[1]     ; 5.935 ; 5.935 ; 5.935 ; 5.935 ;
+; SW[1]      ; HEX0[2]     ; 5.950 ; 5.950 ; 5.950 ; 5.950 ;
+; SW[1]      ; HEX0[3]     ; 5.849 ; 5.849 ; 5.849 ; 5.849 ;
+; SW[1]      ; HEX0[4]     ; 5.843 ; 5.843 ; 5.843 ; 5.843 ;
+; SW[1]      ; HEX0[5]     ; 5.836 ; 5.836 ; 5.836 ; 5.836 ;
+; SW[1]      ; HEX0[6]     ; 5.833 ; 5.833 ; 5.833 ; 5.833 ;
+; SW[1]      ; HEX1[0]     ;       ; 5.938 ; 5.938 ;       ;
+; SW[1]      ; HEX1[3]     ;       ; 6.064 ; 6.064 ;       ;
+; SW[1]      ; HEX1[4]     ;       ; 6.084 ; 6.084 ;       ;
+; SW[1]      ; HEX1[5]     ;       ; 5.949 ; 5.949 ;       ;
++------------+-------------+-------+-------+-------+-------+
+
+
++----------------------------------------------------------+
+; Minimum Propagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; SW[0]      ; HEX0[0]     ; 4.341 ; 4.341 ; 4.341 ; 4.341 ;
+; SW[0]      ; HEX0[1]     ; 4.317 ; 4.619 ; 4.619 ; 4.317 ;
+; SW[0]      ; HEX0[2]     ; 4.332 ; 4.380 ; 4.380 ; 4.332 ;
+; SW[0]      ; HEX0[3]     ; 4.231 ; 4.231 ; 4.231 ; 4.231 ;
+; SW[0]      ; HEX0[4]     ; 4.228 ; 4.530 ; 4.530 ; 4.228 ;
+; SW[0]      ; HEX0[5]     ; 4.218 ; 4.218 ; 4.218 ; 4.218 ;
+; SW[0]      ; HEX0[6]     ; 4.217 ; 4.217 ; 4.217 ; 4.217 ;
+; SW[0]      ; HEX1[0]     ; 4.691 ;       ;       ; 4.691 ;
+; SW[0]      ; HEX1[3]     ; 4.835 ;       ;       ; 4.835 ;
+; SW[0]      ; HEX1[4]     ; 4.855 ;       ;       ; 4.855 ;
+; SW[0]      ; HEX1[5]     ; 4.720 ;       ;       ; 4.720 ;
+; SW[1]      ; HEX0[0]     ; 5.381 ; 5.381 ; 5.381 ; 5.381 ;
+; SW[1]      ; HEX0[1]     ; 5.659 ; 5.357 ; 5.357 ; 5.659 ;
+; SW[1]      ; HEX0[2]     ; 5.421 ; 5.372 ; 5.372 ; 5.421 ;
+; SW[1]      ; HEX0[3]     ; 5.271 ; 5.271 ; 5.271 ; 5.271 ;
+; SW[1]      ; HEX0[4]     ; 5.570 ; 5.268 ; 5.268 ; 5.570 ;
+; SW[1]      ; HEX0[5]     ; 5.258 ; 5.258 ; 5.258 ; 5.258 ;
+; SW[1]      ; HEX0[6]     ; 5.257 ; 5.257 ; 5.257 ; 5.257 ;
+; SW[1]      ; HEX1[0]     ;       ; 5.731 ; 5.731 ;       ;
+; SW[1]      ; HEX1[3]     ;       ; 5.875 ; 5.875 ;       ;
+; SW[1]      ; HEX1[4]     ;       ; 5.895 ; 5.895 ;       ;
+; SW[1]      ; HEX1[5]     ;       ; 5.760 ; 5.760 ;       ;
++------------+-------------+-------+-------+-------+-------+
+
+
++-------------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                                 ;
++-----------------------+---------+--------+----------+---------+---------------------+
+; Clock                 ; Setup   ; Hold   ; Recovery ; Removal ; Minimum Pulse Width ;
++-----------------------+---------+--------+----------+---------+---------------------+
+; Worst-case Slack      ; -2.184  ; -2.402 ; N/A      ; N/A     ; -1.380              ;
+;  CLOCK_50             ; -2.184  ; -2.402 ; N/A      ; N/A     ; -1.380              ;
+;  divisor:comb_6|Q[23] ; -1.400  ; 0.215  ; N/A      ; N/A     ; -0.500              ;
+; Design-wide TNS       ; -34.8   ; -2.402 ; 0.0      ; 0.0     ; -29.38              ;
+;  CLOCK_50             ; -29.214 ; -2.402 ; N/A      ; N/A     ; -25.380             ;
+;  divisor:comb_6|Q[23] ; -5.586  ; 0.000  ; N/A      ; N/A     ; -4.000              ;
++-----------------------+---------+--------+----------+---------+---------------------+
+
+
++--------------------------------------------------------------------------------------+
+; Setup Times                                                                          ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise  ; Fall  ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; SW[*]     ; divisor:comb_6|Q[23] ; 5.239 ; 5.239 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[0]    ; divisor:comb_6|Q[23] ; 5.239 ; 5.239 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[1]    ; divisor:comb_6|Q[23] ; 5.096 ; 5.096 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[10]   ; divisor:comb_6|Q[23] ; 2.026 ; 2.026 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+-------+-------+------------+----------------------+
+
+
++----------------------------------------------------------------------------------------+
+; Hold Times                                                                             ;
++-----------+----------------------+--------+--------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise   ; Fall   ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+--------+--------+------------+----------------------+
+; SW[*]     ; divisor:comb_6|Q[23] ; -0.419 ; -0.419 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[0]    ; divisor:comb_6|Q[23] ; -0.659 ; -0.659 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[1]    ; divisor:comb_6|Q[23] ; -1.699 ; -1.699 ; Rise       ; divisor:comb_6|Q[23] ;
+;  SW[10]   ; divisor:comb_6|Q[23] ; -0.419 ; -0.419 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+--------+--------+------------+----------------------+
+
+
++--------------------------------------------------------------------------------------+
+; Clock to Output Times                                                                ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise  ; Fall  ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; HEX0[*]   ; divisor:comb_6|Q[23] ; 9.433 ; 9.433 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[0]  ; divisor:comb_6|Q[23] ; 9.433 ; 9.433 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[1]  ; divisor:comb_6|Q[23] ; 9.411 ; 9.411 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[2]  ; divisor:comb_6|Q[23] ; 9.400 ; 9.400 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[3]  ; divisor:comb_6|Q[23] ; 9.191 ; 9.191 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[4]  ; divisor:comb_6|Q[23] ; 9.187 ; 9.187 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[5]  ; divisor:comb_6|Q[23] ; 9.176 ; 9.176 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[6]  ; divisor:comb_6|Q[23] ; 9.175 ; 9.175 ; Rise       ; divisor:comb_6|Q[23] ;
+; HEX1[*]   ; divisor:comb_6|Q[23] ; 9.702 ; 9.702 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[0]  ; divisor:comb_6|Q[23] ; 9.252 ; 9.252 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[3]  ; divisor:comb_6|Q[23] ; 9.682 ; 9.682 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[4]  ; divisor:comb_6|Q[23] ; 9.702 ; 9.702 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[5]  ; divisor:comb_6|Q[23] ; 9.407 ; 9.407 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+-------+-------+------------+----------------------+
+
+
++--------------------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                                        ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; Data Port ; Clock Port           ; Rise  ; Fall  ; Clock Edge ; Clock Reference      ;
++-----------+----------------------+-------+-------+------------+----------------------+
+; HEX0[*]   ; divisor:comb_6|Q[23] ; 3.753 ; 3.753 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[0]  ; divisor:comb_6|Q[23] ; 3.893 ; 3.893 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[1]  ; divisor:comb_6|Q[23] ; 3.856 ; 3.856 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[2]  ; divisor:comb_6|Q[23] ; 3.874 ; 3.874 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[3]  ; divisor:comb_6|Q[23] ; 3.765 ; 3.765 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[4]  ; divisor:comb_6|Q[23] ; 3.766 ; 3.766 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[5]  ; divisor:comb_6|Q[23] ; 3.760 ; 3.760 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX0[6]  ; divisor:comb_6|Q[23] ; 3.753 ; 3.753 ; Rise       ; divisor:comb_6|Q[23] ;
+; HEX1[*]   ; divisor:comb_6|Q[23] ; 4.568 ; 4.568 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[0]  ; divisor:comb_6|Q[23] ; 4.568 ; 4.568 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[3]  ; divisor:comb_6|Q[23] ; 4.695 ; 4.695 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[4]  ; divisor:comb_6|Q[23] ; 4.715 ; 4.715 ; Rise       ; divisor:comb_6|Q[23] ;
+;  HEX1[5]  ; divisor:comb_6|Q[23] ; 4.580 ; 4.580 ; Rise       ; divisor:comb_6|Q[23] ;
++-----------+----------------------+-------+-------+------------+----------------------+
+
+
++--------------------------------------------------------------+
+; Progagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; SW[0]      ; HEX0[0]     ; 12.272 ; 12.272 ; 12.272 ; 12.272 ;
+; SW[0]      ; HEX0[1]     ; 12.250 ; 12.250 ; 12.250 ; 12.250 ;
+; SW[0]      ; HEX0[2]     ; 12.239 ; 12.239 ; 12.239 ; 12.239 ;
+; SW[0]      ; HEX0[3]     ; 12.030 ; 12.030 ; 12.030 ; 12.030 ;
+; SW[0]      ; HEX0[4]     ; 12.026 ; 12.026 ; 12.026 ; 12.026 ;
+; SW[0]      ; HEX0[5]     ; 12.015 ; 12.015 ; 12.015 ; 12.015 ;
+; SW[0]      ; HEX0[6]     ; 12.014 ; 12.014 ; 12.014 ; 12.014 ;
+; SW[0]      ; HEX1[0]     ; 12.091 ;        ;        ; 12.091 ;
+; SW[0]      ; HEX1[3]     ; 12.521 ;        ;        ; 12.521 ;
+; SW[0]      ; HEX1[4]     ; 12.541 ;        ;        ; 12.541 ;
+; SW[0]      ; HEX1[5]     ; 12.246 ;        ;        ; 12.246 ;
+; SW[1]      ; HEX0[0]     ; 12.129 ; 12.129 ; 12.129 ; 12.129 ;
+; SW[1]      ; HEX0[1]     ; 12.107 ; 12.107 ; 12.107 ; 12.107 ;
+; SW[1]      ; HEX0[2]     ; 12.096 ; 12.096 ; 12.096 ; 12.096 ;
+; SW[1]      ; HEX0[3]     ; 11.887 ; 11.887 ; 11.887 ; 11.887 ;
+; SW[1]      ; HEX0[4]     ; 11.883 ; 11.883 ; 11.883 ; 11.883 ;
+; SW[1]      ; HEX0[5]     ; 11.872 ; 11.872 ; 11.872 ; 11.872 ;
+; SW[1]      ; HEX0[6]     ; 11.871 ; 11.871 ; 11.871 ; 11.871 ;
+; SW[1]      ; HEX1[0]     ;        ; 11.948 ; 11.948 ;        ;
+; SW[1]      ; HEX1[3]     ;        ; 12.378 ; 12.378 ;        ;
+; SW[1]      ; HEX1[4]     ;        ; 12.398 ; 12.398 ;        ;
+; SW[1]      ; HEX1[5]     ;        ; 12.103 ; 12.103 ;        ;
++------------+-------------+--------+--------+--------+--------+
+
+
++----------------------------------------------------------+
+; Minimum Progagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; SW[0]      ; HEX0[0]     ; 4.341 ; 4.341 ; 4.341 ; 4.341 ;
+; SW[0]      ; HEX0[1]     ; 4.317 ; 4.619 ; 4.619 ; 4.317 ;
+; SW[0]      ; HEX0[2]     ; 4.332 ; 4.380 ; 4.380 ; 4.332 ;
+; SW[0]      ; HEX0[3]     ; 4.231 ; 4.231 ; 4.231 ; 4.231 ;
+; SW[0]      ; HEX0[4]     ; 4.228 ; 4.530 ; 4.530 ; 4.228 ;
+; SW[0]      ; HEX0[5]     ; 4.218 ; 4.218 ; 4.218 ; 4.218 ;
+; SW[0]      ; HEX0[6]     ; 4.217 ; 4.217 ; 4.217 ; 4.217 ;
+; SW[0]      ; HEX1[0]     ; 4.691 ;       ;       ; 4.691 ;
+; SW[0]      ; HEX1[3]     ; 4.835 ;       ;       ; 4.835 ;
+; SW[0]      ; HEX1[4]     ; 4.855 ;       ;       ; 4.855 ;
+; SW[0]      ; HEX1[5]     ; 4.720 ;       ;       ; 4.720 ;
+; SW[1]      ; HEX0[0]     ; 5.381 ; 5.381 ; 5.381 ; 5.381 ;
+; SW[1]      ; HEX0[1]     ; 5.659 ; 5.357 ; 5.357 ; 5.659 ;
+; SW[1]      ; HEX0[2]     ; 5.421 ; 5.372 ; 5.372 ; 5.421 ;
+; SW[1]      ; HEX0[3]     ; 5.271 ; 5.271 ; 5.271 ; 5.271 ;
+; SW[1]      ; HEX0[4]     ; 5.570 ; 5.268 ; 5.268 ; 5.570 ;
+; SW[1]      ; HEX0[5]     ; 5.258 ; 5.258 ; 5.258 ; 5.258 ;
+; SW[1]      ; HEX0[6]     ; 5.257 ; 5.257 ; 5.257 ; 5.257 ;
+; SW[1]      ; HEX1[0]     ;       ; 5.731 ; 5.731 ;       ;
+; SW[1]      ; HEX1[3]     ;       ; 5.875 ; 5.875 ;       ;
+; SW[1]      ; HEX1[4]     ;       ; 5.895 ; 5.895 ;       ;
+; SW[1]      ; HEX1[5]     ;       ; 5.760 ; 5.760 ;       ;
++------------+-------------+-------+-------+-------+-------+
+
+
++-----------------------------------------------------------------------------------------+
+; Setup Transfers                                                                         ;
++----------------------+----------------------+----------+----------+----------+----------+
+; From Clock           ; To Clock             ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++----------------------+----------------------+----------+----------+----------+----------+
+; CLOCK_50             ; CLOCK_50             ; 299      ; 0        ; 0        ; 0        ;
+; divisor:comb_6|Q[23] ; CLOCK_50             ; 1        ; 1        ; 0        ; 0        ;
+; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 42       ; 0        ; 0        ; 0        ;
++----------------------+----------------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-----------------------------------------------------------------------------------------+
+; Hold Transfers                                                                          ;
++----------------------+----------------------+----------+----------+----------+----------+
+; From Clock           ; To Clock             ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++----------------------+----------------------+----------+----------+----------+----------+
+; CLOCK_50             ; CLOCK_50             ; 299      ; 0        ; 0        ; 0        ;
+; divisor:comb_6|Q[23] ; CLOCK_50             ; 1        ; 1        ; 0        ; 0        ;
+; divisor:comb_6|Q[23] ; divisor:comb_6|Q[23] ; 42       ; 0        ; 0        ; 0        ;
++----------------------+----------------------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 3     ; 3    ;
+; Unconstrained Input Port Paths  ; 60    ; 60   ;
+; Unconstrained Output Ports      ; 11    ; 11   ;
+; Unconstrained Output Port Paths ; 73    ; 73   ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Thu Dec 07 14:16:23 2023
+Info: Command: quartus_sta contadorduzia -c contadorduzia
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Warning (335093): TimeQuest Timing Analyzer is analyzing 1 combinational loops as latches.
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'contadorduzia.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332105): Deriving Clocks
+    Info (332105): create_clock -period 1.000 -name divisor:comb_6|Q[23] divisor:comb_6|Q[23]
+    Info (332105): create_clock -period 1.000 -name CLOCK_50 CLOCK_50
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow Model
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -2.184
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -2.184       -29.214 CLOCK_50 
+    Info (332119):    -1.400        -5.586 divisor:comb_6|Q[23] 
+Info (332146): Worst-case hold slack is -2.402
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -2.402        -2.402 CLOCK_50 
+    Info (332119):     0.391         0.000 divisor:comb_6|Q[23] 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -1.380
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.380       -25.380 CLOCK_50 
+    Info (332119):    -0.500        -4.000 divisor:comb_6|Q[23] 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -0.531
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -0.531        -3.591 CLOCK_50 
+    Info (332119):    -0.079        -0.286 divisor:comb_6|Q[23] 
+Info (332146): Worst-case hold slack is -1.557
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.557        -1.557 CLOCK_50 
+    Info (332119):     0.215         0.000 divisor:comb_6|Q[23] 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -1.380
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.380       -25.380 CLOCK_50 
+    Info (332119):    -0.500        -4.000 divisor:comb_6|Q[23] 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 5 warnings
+    Info: Peak virtual memory: 4539 megabytes
+    Info: Processing ended: Thu Dec 07 14:16:25 2023
+    Info: Elapsed time: 00:00:02
+    Info: Total CPU time (on all processors): 00:00:01
+
+

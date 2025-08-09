@@ -1,0 +1,17 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/Aluno/Downloads/somador2bits/somador2bits.v
+source_file = 1, C:/Users/Aluno/Downloads/somador2bits/db/somador2bits.cbx.xml
+source_file = 1, C:/Users/Aluno/Downloads/somador2bits/aula4.v
+design_name = somador2bits
+instance = comp, \A[0]~I , A[0], somador2bits, 1
+instance = comp, \B[0]~I , B[0], somador2bits, 1
+instance = comp, \Te0~I , Te0, somador2bits, 1
+instance = comp, \comb_3|S~0 , comb_3|S~0, somador2bits, 1
+instance = comp, \A[1]~I , A[1], somador2bits, 1
+instance = comp, \B[1]~I , B[1], somador2bits, 1
+instance = comp, \comb_3|Ts~0 , comb_3|Ts~0, somador2bits, 1
+instance = comp, \comb_4|S , comb_4|S, somador2bits, 1
+instance = comp, \comb_4|Ts~0 , comb_4|Ts~0, somador2bits, 1
+instance = comp, \Result[0]~I , Result[0], somador2bits, 1
+instance = comp, \Result[1]~I , Result[1], somador2bits, 1
+instance = comp, \Result[2]~I , Result[2], somador2bits, 1

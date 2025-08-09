@@ -1,0 +1,8 @@
+/*  Implementar usando estrutura hierárquica em Verilog HDL um circuito SOMADOR COMPLETO para a
+adição de números de 4 bits: A3 A2 A1 A0 e B3 B2 B1 B0, positivos.
+
+*/
+
+module somador4bits ()
+
+endmodule 

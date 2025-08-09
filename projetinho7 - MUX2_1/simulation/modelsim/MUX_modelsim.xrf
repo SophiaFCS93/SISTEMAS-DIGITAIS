@@ -1,0 +1,9 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/User/Desktop/CEFET/3º PERIODO/LAB DE SD/Estudo2ProvaPratica/projetinho7 - MUX/MUX.v
+source_file = 1, C:/Users/User/Desktop/CEFET/3º PERIODO/LAB DE SD/Estudo2ProvaPratica/projetinho7 - MUX/db/MUX.cbx.xml
+design_name = MUX
+instance = comp, \sel~I , sel, MUX, 1
+instance = comp, \I1~I , I1, MUX, 1
+instance = comp, \I0~I , I0, MUX, 1
+instance = comp, \saida~0 , saida~0, MUX, 1
+instance = comp, \saida~I , saida, MUX, 1

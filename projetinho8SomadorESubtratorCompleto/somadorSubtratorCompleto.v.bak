@@ -1,0 +1,8 @@
+
+// somadorSubtratorCompleto 
+
+module somadorSubtratorCompleto (M, A, B, Te, S, TS)
+
+	input 
+
+endmodule 

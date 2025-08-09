@@ -1,0 +1,8 @@
+//cabeçalho
+
+module comparadorquatrobits(A,B,IG,MA,ME);
+input [3:0]A,B;
+
+output IG,MA,ME;
+
+endmodule 

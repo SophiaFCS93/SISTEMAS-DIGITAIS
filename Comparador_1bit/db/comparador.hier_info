@@ -1,0 +1,12 @@
+|comparador
+A => ig.IN0
+A => ma.IN0
+A => me.IN0
+B => ig.IN1
+B => me.IN1
+B => ma.IN1
+ig <= ig.DB_MAX_OUTPUT_PORT_TYPE
+ma <= ma.DB_MAX_OUTPUT_PORT_TYPE
+me <= me.DB_MAX_OUTPUT_PORT_TYPE
+
+
